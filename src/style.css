@@ -1,0 +1,105 @@
+.logo {
+  height: 15rem;
+  margin-bottom: 3rem;
+  width: fit-content;
+}
+
+/*========InfoCard========*/
+.infoCard {
+  align-items: center;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  font-family: "Open Sans, sans-serif";
+  height: 22.25rem;
+  text-align: center;
+  width: 21rem;
+}
+
+.cardHeader {
+  align-items: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  border-radius: 1.5rem;
+  box-sizing: border-box;
+  color: #fff;
+  display: flex;
+  font-family: "Open Sans, sans-serif";
+  font-size: 2rem;
+  height: 5.375rem;
+  justify-content: center;
+  margin-bottom: 0.3rem;
+  text-align: center;
+  width: 20rem;
+}
+
+.cardDescription {
+  align-items: center;
+  background-color: rgba(64, 1, 1, 0.7);
+  border-radius: 1.5rem;
+  box-sizing: border-box;
+  color: #fff;
+  display: flex;
+  font-family: "Open Sans", sans-serif;
+  height: 12.125rem;
+  justify-content: center;
+  padding: 0.125rem;
+  width: 18rem;
+}
+
+/*=======Footer=======*/
+footer {
+  margin-top: 2rem;
+  padding: 0.625rem;
+}
+
+.storeLocation {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.locationTitle {
+  align-self: start;
+  display: flex;
+  margin-bottom: 1rem;
+}
+
+.locationAddress {
+  display: flex;
+  flex-direction: row;
+}
+
+.locationAddress span {
+  align-self: center;
+  margin-left: 1.5rem;
+  width: 10rem;
+}
+
+.map {
+  display: inline-block;
+  width: 45%;
+}
+
+.address {
+  float: right;
+  font-size: 0.875rem;
+  margin: 1.25rem;
+  margin-top: 2.5rem;
+}
+
+.contact {
+  color: #400101;
+  float: right;
+  font-family: "EB Garamond", serif;
+  font-size: 1.1em;
+  margin-top: 50px;
+  margin-right: 40px;
+}
+
+.contact li {
+  float: left;
+  list-style: none;
+  margin-left: 25px;
+  padding: 5px;
+}
